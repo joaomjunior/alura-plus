@@ -46,28 +46,17 @@
 
   /* Texto principal */
   .copy { position: absolute; left: 0; top: 50%; transform: translateY(-50%); }
-  .copy__eyebrow {
-    font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
-    color: var(--blue-300); margin-bottom: 14px;
-  }
   .copy__title {
     font-size: 50px; line-height: 1.04; font-weight: 500; letter-spacing: -0.03em;
   }
   .copy__title b { font-weight: 700; }
-  .copy__feature {
-    display: flex; align-items: flex-end; gap: 10px;
-    margin-top: 18px;
-  }
-  .copy__feature .num {
-    font-size: 64px; line-height: .8; font-weight: 800; letter-spacing: -0.05em;
-    background: linear-gradient(180deg, #8FA8FF 0%, var(--blue-500) 100%);
-    -webkit-background-clip: text; background-clip: text; color: transparent;
-  }
-  .copy__feature p { font-size: 16px; line-height: 1.2; font-weight: 600; padding-bottom: 2px; }
 
   /* Card de oferta com glow */
+  .deal {
+    position: absolute; left: 450px; top: 50%; transform: translateY(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 18px;
+  }
   .offer {
-    position: absolute; left: 400px; top: 50%; transform: translateY(-58%);
     display: flex; align-items: center; gap: 18px;
     padding: 18px 24px;
     border-radius: 18px;
@@ -87,14 +76,13 @@
   .offer__price strong span { font-size: 22px; letter-spacing: -0.02em; margin-left: 2px; }
 
   .legal {
-    position: absolute; left: 400px; width: 320px; top: 272px;
+    width: 320px; margin-top: -4px;
     font-size: 11px; line-height: 1.35; color: rgba(255,255,255,.7); text-align: center;
   }
 
   /* CTA */
   .cta {
-    position: absolute; left: 750px; top: 50%; transform: translateY(-90%);
-    display: inline-flex; align-items: center; height: 48px; padding: 0 28px;
+    display: inline-flex; align-items: center; height: 48px; padding: 0 40px;
     border-radius: 999px; background: #fff; color: #000;
     font-size: 18px; font-weight: 600; text-decoration: none;
   }
@@ -120,16 +108,7 @@
     filter: drop-shadow(0 16px 14px rgba(0,0,20,.45));
   }
 
-  .tag {
-    position: absolute; right: -64px; top: 50%;
-    transform: translateY(-50%) rotate(-90deg); transform-origin: center;
-    font-size: 10px; font-weight: 700; letter-spacing: .12em; color: rgba(255,255,255,.75);
-  }
 
-  /* Indicadores de carrossel */
-  .dots { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); display: flex; gap: 8px; }
-  .dots i { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.45); }
-  .dots i.on { background: var(--blue-500); width: 22px; border-radius: 4px; }
 </style>
 </head>
 <body>
@@ -139,32 +118,24 @@
 
     <div class="safe">
       <div class="copy">
-        <p class="copy__eyebrow">Semana do smartphone</p>
         <h2 class="copy__title">Seu novo celular<br><b>está aqui.</b></h2>
-        <div class="copy__feature">
-          <span class="num">3</span>
-          <p>marcas líderes<br>em um só lugar</p>
+      </div>
+
+      <div class="deal">
+        <div class="offer">
+          <p class="offer__lead">Smartphones<br><b>selecionados</b><br>com até</p>
+          <span class="offer__divider"></span>
+          <p class="offer__price"><small>desconto de</small><strong>40%<span>OFF</span></strong></p>
         </div>
+        <a class="cta" href="#">Compre já</a>
+        <p class="legal">*Condições válidas apenas para produtos selecionados, enquanto durarem os estoques.</p>
       </div>
-
-      <div class="offer">
-        <p class="offer__lead">Smartphones<br><b>selecionados</b><br>com até</p>
-        <span class="offer__divider"></span>
-        <p class="offer__price"><small>desconto de</small><strong>40%<span>OFF</span></strong></p>
-      </div>
-      <p class="legal">*Condições válidas apenas para produtos selecionados, enquanto durarem os estoques.</p>
-
-      <a class="cta" href="#">Compre já</a>
 
       <div class="stage">
         <div class="platform"><div class="platform__top"></div><div class="platform__front"></div></div>
         <img src="assets/smartphones.png" alt="Smartphones Samsung Galaxy M47 5G, iPhone e Motorola moto g37">
       </div>
-
-      <span class="tag">PUBLICIDADE</span>
     </div>
-
-    <div class="dots"><i></i><i></i><i class="on"></i><i></i></div>
   </section>
 </body>
 </html>
